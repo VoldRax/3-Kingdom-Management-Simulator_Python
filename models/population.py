@@ -71,6 +71,3 @@ class Population:
 
     def all_jobs(self):
         return self.jobs
-
-    def iddhkd():
-     pass    
